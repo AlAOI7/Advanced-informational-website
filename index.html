@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد علي | الواجهة السائلة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- خلفية ديناميكية -->
+    <div class="fluid-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- مؤشر الماوس المخصص -->
+    <div class="cursor-follower"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- شريط التنقل -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">AHMED</span>
+                <span class="logo-dot"></span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="navbar" id="navbar">
+                <li><a href="#home" class="nav-link" data-text="الرئيسية">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link" data-text="السيرة">السيرة</a></li>
+                <li><a href="#services" class="nav-link" data-text="الخدمات">الخدمات</a></li>
+                <li><a href="#portfolio" class="nav-link" data-text="الأعمال">الأعمال</a></li>
+                <li><a href="#contact" class="nav-link" data-text="الاتصال">الاتصال</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-pulse"></span>
+                    متاح للعمل
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">أحمد علي</span>
+                    <span class="title-line gradient-wave">مبدع رقمي</span>
+                </h1>
+                <div class="hero-description">
+                    <p>أحوّل الأفكار المجردة إلى <span class="highlight-stroke">تجارب رقمية</span> لا تُنسى. حيث يصبح الكود <span class="highlight-stroke">فناً</span> وتصبح الواجهات <span class="highlight-stroke">حواراً</span>.</p>
+                </div>
+                <div class="hero-cta">
+                    <a href="#contact" class="cta-primary">
+                        <span>ابدأ الرحلة</span>
+                        <svg class="arrow-svg" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#portfolio" class="cta-secondary">استكشف الأعمال</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="12">0</span>
+                        <span class="stat-label">مشروع</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="9">0</span>
+                        <span class="stat-label">عميل سعيد</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">سنوات خبرة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-avatar">
+                    <div class="avatar-container">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-inner">
+                            <span class="avatar-letter">أ</span>
+                        </div>
+                        <div class="avatar-particles">
+                            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+                            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span><span></span>
+        </div>
+    </section>
+
+    <!-- قسم السيرة الذاتية -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">من أنا</span>
+                <h2 class="section-title">السيرة الذاتية</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-header">
+                        <div class="card-icon-strip"></div>
+                        <h3>الرحلة</h3>
+                    </div>
+                    <p>بدأت رحلتي مع البرمجة قبل 3 سنوات، ومنذ ذلك الحين وأنا أسعى لخلق تجارب رقمية تترك بصمة. أؤمن بأن التصميم الجيد ليس مجرد واجهة جميلة، بل هو حوار بين المستخدم والتقنية.</p>
+                    <div class="skill-cluster">
+                        <div class="skill-group">
+                            <span class="skill-name">HTML5</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-name">CSS3</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content">
+                            <h4>مطور أول</h4>
+                            <p>انضممت لفريق تطوير متخصص في الواجهات التفاعلية</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2023</div>
+                        <div class="timeline-content">
+                            <h4>مصمم واجهات مستقل</h4>
+                            <p>أكملت 8 مشاريع مستقلة بتقييمات ممتازة</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2022</div>
+                        <div class="timeline-content">
+                            <h4>بداية الرحلة</h4>
+                            <p>بدأت تعلم البرمجة وتطوير المواقع</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="services">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">ما أقدمه</span>
+                <h2 class="section-title">خدمات إبداعية</h2>
+            </div>
+            <div class="services-showcase">
+                <div class="service-showcase-item">
+                    <div class="service-number">01</div>
+                    <div class="service-content">
+                        <h3>هوية رقمية متكاملة</h3>
+                        <p>أصنع هوية بصرية رقمية تعكس شخصيتك أو علامتك التجارية بأسلوب فريد.</p>
+                        <div class="service-more">
+                            <span>اكتشف</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-showcase-item">
+                    <div class="service-number">02</div>
+                    <div class="service-content">
+                        <h3>تجارب تفاعلية</h3>
+                        <p>أضفِ الحياة على موقعك بحركات وأنيميشن تأسر الزوار.</p>
+                        <div class="service-more">
+                            <span>اكتشف</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-showcase-item">
+                    <div class="service-number">03</div>
+                    <div class="service-content">
+                        <h3>استشارات تقنية</h3>
+                        <p>أقدم استشارات متخصصة لتحسين أداء وتجربة مواقعك الحالية.</p>
+                        <div class="service-more">
+                            <span>اكتشف</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأعمال -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">معرض الأعمال</span>
+                <h2 class="section-title">مشاريع مميزة</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-overlay">
+                        <h3>متجر أزياء</h3>
+                        <p>تجربة تسوق استثنائية</p>
+                        <div class="portfolio-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-overlay">
+                        <h3>وكالة تسويق</h3>
+                        <p>هوية رقمية احترافية</p>
+                        <div class="portfolio-tech">
+                            <span>React</span><span>Framer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-overlay">
+                        <h3>تطبيق مهام</h3>
+                        <p>إدارة ذكية للوقت</p>
+                        <div class="portfolio-tech">
+                            <span>Vue</span><span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-overlay">
+                        <h3>مدونة شخصية</h3>
+                        <p>منصة للمحتوى الإبداعي</p>
+                        <div class="portfolio-tech">
+                            <span>WordPress</span><span>PHP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">لنعمل معاً</span>
+                <h2 class="section-title">هيا نبتكر شيئاً مميزاً</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p>لديك فكرة؟ مشروع تريد إنجازه؟ أنا هنا لمساعدتك في تحويل رؤيتك إلى واقع رقمي.</p>
+                    <div class="contact-detail">
+                        <div class="detail-line">
+                            <span>البريد</span>
+                            <a href="mailto:ahmed@example.com">ahmed@example.com</a>
+                        </div>
+                        <div class="detail-line">
+                            <span>المكان</span>
+                            <span>القاهرة، مصر</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">Behance</a>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form-advanced">
+                    <div class="form-field">
+                        <input type="text" id="contactName" required>
+                        <label>الاسم</label>
+                    </div>
+                    <div class="form-field">
+                        <input type="email" id="contactEmail" required>
+                        <label>البريد الإلكتروني</label>
+                    </div>
+                    <div class="form-field">
+                        <select id="contactService" required>
+                            <option value="" disabled selected></option>
+                            <option>تصميم موقع جديد</option>
+                            <option>تطوير واجهات</option>
+                            <option>استشارة تقنية</option>
+                        </select>
+                        <label>نوع الخدمة</label>
+                    </div>
+                    <div class="form-field">
+                        <textarea id="contactMessage" rows="4" required></textarea>
+                        <label>رسالتك</label>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        <span>أرسل الرسالة</span>
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <div id="formFeedbackAdvanced" class="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>أحمد علي</h3>
+                <p>مبدع رقمي</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#about">السيرة</a>
+                <a href="#services">الخدمات</a>
+                <a href="#portfolio">الأعمال</a>
+            </div>
+            <div class="footer-copyright">
+                <p>جميع الحقوق محفوظة © 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
